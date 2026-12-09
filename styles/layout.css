@@ -233,7 +233,7 @@ File: Layout CSS
 #footer .heading{margin-bottom:50px; font-size:1.2rem;}
 
 #footer input, #footer button{border:1px solid;}
-#footer input{display:block; width:100%; padding:8px;}
+#footer input{display:block; width:10%; padding:8px;}
 #footer button{padding:8px 18px 10px; text-transform:uppercase; font-weight:400; cursor:pointer;}
 
 #footer .linklist li{display:block; margin-bottom:15px; padding:0 0 15px 0; border-bottom:1px solid;}
