@@ -1,13 +1,25 @@
 var subjectObject = {
-  "Front-end": {
+  "Tutoring Coding Languages": {
     "HTML": ["Links", "Images", "Tables", "Lists"],
     "CSS": ["Borders", "Margins", "Backgrounds", "Float"],
     "JavaScript": ["Variables", "Operators", "Functions", "Conditions"]
   },
-  "Back-end": {
+  "Software Development and Design": {
     "PHP": ["Variables", "Strings", "Arrays"],
     "SQL": ["SELECT", "UPDATE", "DELETE"]
-  }
+  },
+  "AI Integration, Automation and Security": {
+    "PHP": ["Variables", "Strings", "Arrays"],
+    "SQL": ["SELECT", "UPDATE", "DELETE"]
+  },
+  "AI Integration, Automation and Security": {
+    "PHP": ["Variables", "Strings", "Arrays"],
+    "SQL": ["SELECT", "UPDATE", "DELETE"]
+  },
+   "Business Analysis": {
+    "PHP": ["Variables", "Strings", "Arrays"],
+    "SQL": ["SELECT", "UPDATE", "DELETE"]
+  } 
 }
 window.onload = function() {
   var subjectSel = document.getElementById("subject");
