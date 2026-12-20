@@ -5,6 +5,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
 <link href="styles/layout.css" rel="stylesheet" type="text/css" media="all">
+  
+<script src="AI.js"></script>
   <!-- <link href="styles/homepage.css" rel="stylesheet" type="text/css" media="all">
   <link href="styles/font-awesome.css" rel="stylesheet" type="text/css" media="all">
   <link href="styles/framework.css" rel="stylesheet" type="text/css" media="all"> -->
@@ -56,6 +58,35 @@
          </p>
         <footer><a class="btn" href="contact.html">More Info</a></footer>
          </div>
+    <div class="chat-container">
+
+    <header class="chat-header">
+        <h2>My AI Assistant</h2>
+        <span>● Online</span>
+    </header>
+
+    <main class="chat-messages" id="messages">
+        <div class="message bot">
+            Hello! 👋 How can I help you today?
+        </div>
+    </main>
+
+    <div class="typing" id="typing">
+        AI is thinking...
+    </div>
+
+    <form class="chat-input" id="chatForm">
+        <input
+            type="text"
+            id="userInput"
+            placeholder="Message your AI..."
+            autocomplete="off"
+            required
+        >
+        <button type="submit">Send ➤</button>
+    </form>
+
+</div>
          </div>
         <video width="400" controls>
          <source src="imgs/Vid.mp4" type="video/mp4">
