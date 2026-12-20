@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My AI Assistant</title>
+    <link rel="stylesheet" href="styles/AI.css">
+</head>
+<body>
+
+<div class="chat-container">
+
+    <header class="chat-header">
+        <h2>My AI Assistant</h2>
+        <span>● Online</span>
+    </header>
+
+    <main class="chat-messages" id="messages">
+        <div class="message bot">
+            Hello! 👋 How can I help you today?
+        </div>
+    </main>
+
+    <div class="typing" id="typing">
+        AI is thinking...
+    </div>
+
+    <form class="chat-input" id="chatForm">
+        <input
+            type="text"
+            id="userInput"
+            placeholder="Message your AI..."
+            autocomplete="off"
+            required
+        >
+        <button type="submit">Send ➤</button>
+    </form>
+
+</div>
+
+<script src="script/AI.js"></script>
+</body>
+</html>
